@@ -1,0 +1,3 @@
+numpy>=1.24
+matplotlib>=3.7
+tensorflow>=2.13        # required for the Keras XOR demo (demo 4 only)
