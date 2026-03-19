@@ -42,7 +42,7 @@ neural_network_from_scratch/
 git clone <your-repo-url>
 cd neural_network_from_scratch
 
-# 2. Create a virtual environment (recommended)
+# 2. Create a virtual environment (optional)
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 
